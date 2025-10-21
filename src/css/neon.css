@@ -1,0 +1,11 @@
+.neon {
+    font-weight: 900;
+    font-size: 2rem;
+    animation: blink 0.3s steps(2) infinite;
+    color: #fff;
+    text-shadow: 0 0 12px #ff0;
+  }
+  @keyframes blink {
+    50% { opacity: 0; }
+  }
+  

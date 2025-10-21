@@ -1,0 +1,11 @@
+.floaty {
+    position: fixed;
+    padding: 6px 10px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.8);
+    box-shadow: 2px 2px 0 0 #000;
+    border: 3px solid #000;
+  }
+  .floaty.one { top: 20vh; left: 5vw; }
+  .floaty.two { top: 60vh; left: 80vw; }
+  

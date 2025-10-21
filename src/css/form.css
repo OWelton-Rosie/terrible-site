@@ -1,0 +1,12 @@
+input, select, textarea {
+    padding: 10px;
+    border: 4px double #000;
+    background: linear-gradient(180deg, #fff, #eee);
+    font-size: 1rem;
+  }
+  label {
+    display: block;
+    margin: 6px 0;
+    font-weight: 700;
+  }
+  

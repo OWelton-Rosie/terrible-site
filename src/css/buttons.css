@@ -1,0 +1,33 @@
+/* Blinding buttons */
+button,
+.btn {
+  padding: 18px 28px;
+  border-radius: 0;
+  border: 6px solid #000;
+  cursor: pointer;
+  font-weight: 900;
+  text-transform: uppercase;
+  box-shadow: 0 0 0 6px rgba(255,255,255,0.6) inset;
+  background: linear-gradient(45deg, #ff0, #f00);
+  color: #000;
+}
+
+/* Big variant (extra awful) */
+.big {
+  font-size: 1.8rem;
+  background: linear-gradient(45deg, #ff0, #f00);
+  color: #000;
+}
+
+/* Hover and active chaos */
+button:hover,
+.btn:hover {
+  transform: rotate(2deg) scale(1.1);
+  background: linear-gradient(90deg, #0ff, #f0f);
+}
+
+button:active,
+.btn:active {
+  transform: scale(0.95);
+  box-shadow: 0 0 10px 5px rgba(255,0,0,0.5);
+}

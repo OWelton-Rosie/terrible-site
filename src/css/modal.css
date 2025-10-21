@@ -1,0 +1,30 @@
+.modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60vw;
+    max-width: 900px;
+    padding: 20px;
+    background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200"><rect fill="%23ff0" width="400" height="200"/></svg>') no-repeat center/cover;
+    border: 10px solid black;
+    z-index: 9999;
+  }
+  .modal h2 {
+    margin: 0 0 12px 0;
+  }
+  .close {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    background: red;
+    color: white;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    font-weight: 900;
+    cursor: pointer;
+  }
+  

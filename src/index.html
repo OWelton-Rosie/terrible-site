@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>THE MOST ANNOYING WEBSITE</title>
+  <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+  <div class="underlay"></div>
+  <div class="spinner" aria-hidden></div>
+  <div class="container">
+    <h1>WELCOME TO THE MOST UNUSABLE SITE</h1>
+    <marquee behavior="alternate">THIS TEXT MOVES BACK AND FORTH — TRY TO READ IT</marquee>
+
+    <div>
+      <button class="btn big" id="randomColor">Change Everything</button>
+      <button class="btn" id="popup">Surprise Me</button>
+      <button class="btn" id="trap">Try to Close Modal</button>
+    </div>
+
+    <p class="neon">Blinking BLINKING blink! LOOK HERE!</p>
+
+    <div style="display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap;justify-content:center;width:100%">
+      <section style="width:320px;padding:10px;border:8px groove cyan;background:linear-gradient(180deg,#fff,#ffd)">
+        <h3>Subscribe (but we won't actually do anything)</h3>
+        <form id="fakeForm" onsubmit="return false;">
+          <label for="email">Email (required)</label>
+          <input id="email" type="email" placeholder="your@email.com" required>
+          <label for="color">Pick your favourite color</label>
+          <select id="color"><option>Hot Pink</option><option>Electric Lime</option><option>Vomitorium</option></select>
+          <div style="margin-top:8px"><button class="btn" id="submitBtn">Subscribe</button></div>
+        </form>
+      </section>
+
+      <section style="width:420px;padding:10px;border:10px dashed lime;background:linear-gradient(90deg,#0f0,#00f);color:#000">
+        <h3>Important info</h3>
+        <table>
+          <tr><th>Thing</th><th>Meaning</th></tr>
+          <tr><td>Red</td><td>Blue</td></tr>
+          <tr><td>Left</td><td>Right</td></tr>
+          <tr><td>Yes</td><td>No</td></tr>
+        </table>
+      </section>
+    </div>
+
+    <div style="width:95%;max-width:900px;margin-top:12px;text-align:left">
+      <p>If you'd rather not be annoyed, that's too bad — stay and click things!</p>
+    </div>
+  </div>
+
+  <div class="floaty one">Floating box A</div>
+  <div class="floaty two">Floating box B</div>
+
+  <div id="annoyingModal" class="modal" role="dialog" aria-modal="true" hidden>
+    <div class="close" id="fakeClose">X</div>
+    <h2>PLEASE READ THIS VERY IMPORTANT MESSAGE</h2>
+    <p>By staying on this site you agree to being mildly inconvenienced for the rest of your session. There is nothing to see here.</p>
+    <p style="font-size:0.9rem">(Try closing this — we made it difficult)</p>
+    <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px">
+      <button class="btn" id="agree">Agree</button>
+      <button class="btn" id="decline">Decline</button>
+    </div>
+  </div>
+
+  <footer>© 2099 THE MOST ANNOYING WEBSITE — All rights reserved (?)</footer>
+
+  <audio id="earworm" loop>
+    <source src="https://www2.cs.uic.edu/~i101/SoundFiles/ImperialMarch60.wav" type="audio/wav">
+    <!-- fallback short beep */ -->
+  </audio>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

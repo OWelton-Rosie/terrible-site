@@ -1,0 +1,15 @@
+table {
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 1000px;
+  }
+  th, td {
+    border: 6px solid magenta;
+    padding: 12px;
+    background: linear-gradient(90deg, #0ff, #f0f);
+  }
+  th { font-size: 1.2rem; }
+  tr:nth-child(even) td {
+    background: linear-gradient(90deg, #f00, #00f);
+  }
+  

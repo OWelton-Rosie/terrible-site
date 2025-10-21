@@ -1,0 +1,12 @@
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    padding: 6px 0;
+    font-size: 8px;
+    background: linear-gradient(90deg, rgba(0,0,0,0.7), rgba(255,255,255,0.1));
+    color: #fff;
+  }
+  
