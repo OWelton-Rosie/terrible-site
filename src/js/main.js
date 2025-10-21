@@ -1,4 +1,3 @@
-import { setupModal } from './modal.js';
 import { setupPopup } from './popup.js';
 import { setupRandomizer } from './randomise.js';
 import { setupForm } from './form.js';
@@ -10,7 +9,6 @@ import { setupConfirmLoop } from './confirmLoop.js';
 import { setupClipboardBlock } from './clipboard.js';
 
 window.addEventListener('DOMContentLoaded', () => {
-  setupModal();
   setupPopup();
   setupRandomizer();
   setupForm();
